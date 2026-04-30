@@ -1,0 +1,24 @@
+{
+  "server": {
+    "port": 3010,
+    "host": "0.0.0.0"
+  },
+  "cache": {
+    "ttl": 300000,
+    "enabled": true
+  },
+  "telegram": {
+    "maxChats": 30,
+    "maxMessagesPerChat": 150
+  },
+  "projects": {
+    "directory": "/root/.openclaw/workspace/daily-projects",
+    "maxRecent": 15
+  },
+  "features": {
+    "autoRefresh": true,
+    "autoRefreshInterval": 300000,
+    "darkTheme": false,
+    "notifications": true
+  }
+}

@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>📈 Детальная статистика</title>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.0/dist/chart.umd.min.js"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>📈 Детальная статистика</h1>
+            <p class="subtitle">Углублённый анализ активности</p>
+            <a href="/" style="color: white; text-decoration: none;">← Назад к дашборду</a>
+        </header>
+
+        <div class="stats-grid">
+            <!-- Статистика по времени суток -->
+            <div class="card chart-card">
+                <h2>🌅 Активность по времени суток</h2>
+                <canvas id="timeOfDayChart"></canvas>
+            </div>
+
+            <!-- Тренд активности -->
+            <div class="card chart-card">
+                <h2>📊 Тренд активности (последние 30 дней)</h2>
+                <canvas id="trendChart"></canvas>
+            </div>
+
+            <!-- Сравнение чатов -->
+            <div class="card chart-card">
+                <h2>💬 Топ-10 чатов (сравнение)</h2>
+                <canvas id="chatsComparisonChart"></canvas>
+            </div>
+
+            <!-- Статистика по типам -->
+            <div class="card">
+                <h2>📋 Детальная статистика</h2>
+                <div id="detailed-stats"></div>
+            </div>
+
+            <!-- Паттерны активности -->
+            <div class="card">
+                <h2>🔍 Обнаруженные паттерны</h2>
+                <div id="patterns"></div>
+            </div>
+
+            <!-- Рекомендации -->
+            <div class="card">
+                <h2>💡 Рекомендации</h2>
+                <div id="recommendations"></div>
+            </div>
+        </div>
+
+        <footer>
+            <button onclick="window.location.href='/'" class="refresh-btn">🏠 На главную</button>
+            <button onclick="loadDetailedData()" class="refresh-btn">🔄 Обновить</button>
+        </footer>
+    </div>
+
+    <script src="detailed.js"></script>
+</body>
+</html>

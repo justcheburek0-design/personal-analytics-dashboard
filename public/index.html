@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <meta name="description" content="Personal Analytics Dashboard - статистика активности в Telegram и проектах">
+    <meta name="theme-color" content="#667eea">
+    <title>📊 Personal Analytics Dashboard</title>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.0/dist/chart.umd.min.js"></script>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="print.css" media="print">
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>📊</text></svg>">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>📊 Personal Analytics Dashboard</h1>
+            <p class="subtitle">Твоя активность и статистика в реальном времени</p>
+            <div id="current-time"></div>
+        </header>
+
+        <div class="stats-grid">
+            <!-- Общая статистика -->
+            <div class="card">
+                <h2>📈 Обзор</h2>
+                <div class="stat-item">
+                    <span class="stat-label">Всего чатов:</span>
+                    <span class="stat-value" id="total-chats">-</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-label">Всего сообщений:</span>
+                    <span class="stat-value" id="total-messages">-</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-label">Среднее в день:</span>
+                    <span class="stat-value" id="avg-per-day">-</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-label">Проектов:</span>
+                    <span class="stat-value" id="total-projects">-</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-label">Самый активный час:</span>
+                    <span class="stat-value" id="most-active-hour">-</span>
+                </div>
+            </div>
+
+            <!-- Инсайты -->
+            <div class="card">
+                <h2>💡 Инсайты</h2>
+                <div id="insights"></div>
+            </div>
+
+            <!-- График активности по часам -->
+            <div class="card chart-card">
+                <h2>⏰ Активность по часам</h2>
+                <canvas id="hourlyChart"></canvas>
+            </div>
+
+            <!-- График активности по дням -->
+            <div class="card chart-card">
+                <h2>📅 Активность по дням (последние 14 дней)</h2>
+                <canvas id="dailyChart"></canvas>
+            </div>
+
+            <!-- График по дням недели -->
+            <div class="card">
+                <h2>📆 Активность по дням недели</h2>
+                <canvas id="weekdayChart"></canvas>
+            </div>
+
+            <!-- Топ чатов -->
+            <div class="card">
+                <h2>💬 Топ-15 чатов</h2>
+                <div id="top-chats"></div>
+            </div>
+
+            <!-- Последние проекты -->
+            <div class="card">
+                <h2>🚀 Последние проекты</h2>
+                <div id="recent-projects"></div>
+            </div>
+
+            <!-- Статистика по месяцам -->
+            <div class="card">
+                <h2>📊 Проекты по месяцам</h2>
+                <canvas id="monthlyChart"></canvas>
+            </div>
+        </div>
+
+        <footer>
+            <p>Обновлено: <span id="last-update">-</span></p>
+            <p>Кэш: <span id="cache-status">-</span></p>
+            <a href="/detailed.html" class="refresh-btn" style="text-decoration: none; display: inline-block;">📈 Детальная статистика</a>
+            <button onclick="loadData()" class="refresh-btn">🔄 Обновить</button>
+            <button onclick="clearCache()" class="refresh-btn" style="background: #764ba2; color: white;">🗑️ Очистить кэш</button>
+        </footer>
+    </div>
+
+    <script src="app.js"></script>
+    <script src="export.js"></script>
+    <script src="notifications.js"></script>
+    <script src="settings.js"></script>
+    <script src="performance.js"></script>
+</body>
+</html>

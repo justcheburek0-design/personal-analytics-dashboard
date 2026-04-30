@@ -1,0 +1,25 @@
+@media print {
+    body {
+        background: white;
+        padding: 10px;
+    }
+    
+    header {
+        color: #333;
+        text-shadow: none;
+    }
+    
+    .refresh-btn {
+        display: none;
+    }
+    
+    .card {
+        page-break-inside: avoid;
+        box-shadow: none;
+        border: 1px solid #ddd;
+    }
+    
+    footer {
+        color: #333;
+    }
+}
