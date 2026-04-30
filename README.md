@@ -1,6 +1,13 @@
 # 📊 Personal Analytics Dashboard
 
+[![CI/CD](https://github.com/justcheburek0-design/personal-analytics-dashboard/actions/workflows/ci.yml/badge.svg)](https://github.com/justcheburek0-design/personal-analytics-dashboard/actions/workflows/ci.yml)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+[![Node.js Version](https://img.shields.io/badge/node-%3E%3D14.0.0-brightgreen)](https://nodejs.org/)
+[![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
+
 Полнофункциональный персональный дашборд для отслеживания активности в Telegram и проектах.
+
+**🔗 GitHub:** https://github.com/justcheburek0-design/personal-analytics-dashboard
 
 ## 🚀 Быстрый старт
 
